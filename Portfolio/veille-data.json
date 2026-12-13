@@ -1,4 +1,29 @@
 {
-  "updated": "12/12/2026 22:55 UTC",
-  "articles": []
+  "updated": "13/12/2026 22:37 UTC",
+  "articles": [
+    {
+      "title": "Dronisation et intelligence artificielle : la grande transformation de l’armée de terre avec la révolution technologique",
+      "summary": "DÉCRYPTAGE - Le nouveau chef d’état-major de l’armée de terre, le général de Montgros, veut doter les forces de 31 unités de drones et développer l’usage de l’intelligence artificielle.",
+      "link": "https://www.lefigaro.fr/international/dronisation-et-intelligence-artificielle-la-grande-transformation-de-l-armee-de-terre-avec-la-revolution-technologique-20261213",
+      "date": "Décembre 2026",
+      "timestamp": 1797183000.0,
+      "source": "Le Figaro - International : Actualité internationale en direct"
+    },
+    {
+      "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+      "summary": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+      "date": "Décembre 2026",
+      "timestamp": 1797152406.0,
+      "source": "Pixels : Toute l’actualité sur Le Monde.fr."
+    },
+    {
+      "title": "L’armée française a fait voler une IA dans un avion de chasse, voici à quoi elle sert vraiment",
+      "summary": "L'armée de l'Air et de l'Espace a testé le 8 décembre un logiciel d'intelligence artificielle conçu par Thales à bord d'un Mirage 2000D. Il ne pilote pas l'avion, mais aide l'équipage à trouver le chemin le plus sûr au-dessus d'un territoire hostile.",
+      "link": "https://www.01net.com/actualites/larmee-francaise-a-fait-voler-une-ia-dans-un-avion-de-chasse-voici-a-quoi-elle-sert-vraiment.html",
+      "date": "Décembre 2026",
+      "timestamp": 1797149013.0,
+      "source": "01net.com"
+    }
+  ]
 }
