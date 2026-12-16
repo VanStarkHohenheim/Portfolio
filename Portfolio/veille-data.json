@@ -1,21 +1,21 @@
 {
-  "updated": "15/12/2026 03:13 UTC",
+  "updated": "16/12/2026 02:48 UTC",
   "articles": [
     {
-      "title": "Dronisation et intelligence artificielle : la grande transformation de l’armée de terre avec la révolution technologique",
-      "summary": "DÉCRYPTAGE - Le nouveau chef d’état-major de l’armée de terre, le général de Montgros, veut doter les forces de 31 unités de drones et développer l’usage de l’intelligence artificielle.",
-      "link": "https://www.lefigaro.fr/international/dronisation-et-intelligence-artificielle-la-grande-transformation-de-l-armee-de-terre-avec-la-revolution-technologique-20261213",
+      "title": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
+      "summary": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pas au choix du président américain de parler de « superintelligence » pour désigner l’intelligence artificielle.",
+      "link": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
       "date": "Décembre 2026",
-      "timestamp": 1797183000.0,
-      "source": "Le Figaro - International : Actualité internationale en direct"
+      "timestamp": 1797377368.0,
+      "source": "International : Toute l’actualité sur Le Monde.fr."
     },
     {
-      "title": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
-      "summary": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+      "title": "« J’ai perdu confiance » : un ingénieur de Google démissionne et alerte sur l’IA",
+      "summary": "Quatorze ans chez Google, presque tous passés sur Google Traduction, et une lettre ouverte pour solde de tout compte. Jeff Klingner accuse son ex-employeur d'avoir renié sa promesse de 2018 sur les armes autonomes.",
+      "link": "https://www.01net.com/actualites/jai-perdu-confiance-un-ingenieur-de-google-demissionne-et-alerte-sur-lia.html",
       "date": "Décembre 2026",
-      "timestamp": 1797152406.0,
-      "source": "Pixels : Toute l’actualité sur Le Monde.fr."
+      "timestamp": 1797354059.0,
+      "source": "01net.com"
     }
   ]
 }
