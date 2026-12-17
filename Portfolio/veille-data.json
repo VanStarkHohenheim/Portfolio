@@ -1,4 +1,21 @@
 {
-  "updated": "16/12/2026 17:47 UTC",
-  "articles": []
+  "updated": "17/12/2026 13:58 UTC",
+  "articles": [
+    {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "date": "Décembre 2026",
+      "timestamp": 1797507039.0,
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Comment OpenAI, Anthropic et Meta ont démasqué une entreprise russe qui utilisait l’IA pour recruter des combattants à l’étranger",
+      "summary": "RÉCIT – Une entreprise basée à Moscou aurait orchestré une vaste campagne de recrutement de combattants dans une vingtaine de pays, selon des révélations des trois géants de la tech. Elle aurait notamment exploité les capacités de l’intelligence artificielle.",
+      "link": "https://www.lefigaro.fr/international/comment-openai-anthropic-et-meta-ont-demasque-une-entreprise-russe-qui-utilisait-l-ia-pour-recruter-des-combattants-a-l-etranger-20261216",
+      "date": "Décembre 2026",
+      "timestamp": 1797444434.0,
+      "source": "Le Figaro - International : Actualité internationale en direct"
+    }
+  ]
 }
