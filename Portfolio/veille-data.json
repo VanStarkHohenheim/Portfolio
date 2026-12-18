@@ -1,21 +1,13 @@
 {
-  "updated": "17/12/2026 13:58 UTC",
+  "updated": "18/12/2026 13:39 UTC",
   "articles": [
     {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "date": "Décembre 2026",
-      "timestamp": 1797507039.0,
+      "timestamp": 1797595343.0,
       "source": "The Hacker News"
-    },
-    {
-      "title": "Comment OpenAI, Anthropic et Meta ont démasqué une entreprise russe qui utilisait l’IA pour recruter des combattants à l’étranger",
-      "summary": "RÉCIT – Une entreprise basée à Moscou aurait orchestré une vaste campagne de recrutement de combattants dans une vingtaine de pays, selon des révélations des trois géants de la tech. Elle aurait notamment exploité les capacités de l’intelligence artificielle.",
-      "link": "https://www.lefigaro.fr/international/comment-openai-anthropic-et-meta-ont-demasque-une-entreprise-russe-qui-utilisait-l-ia-pour-recruter-des-combattants-a-l-etranger-20261216",
-      "date": "Décembre 2026",
-      "timestamp": 1797444434.0,
-      "source": "Le Figaro - International : Actualité internationale en direct"
     }
   ]
 }
