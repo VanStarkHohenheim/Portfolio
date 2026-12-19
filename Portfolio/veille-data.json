@@ -1,6 +1,14 @@
 {
-  "updated": "18/12/2026 13:39 UTC",
+  "updated": "19/12/2026 12:57 UTC",
   "articles": [
+    {
+      "title": "« Tout refus aura des conséquences » : un éditeur de jeux vidéo oblige ses salariés à utiliser l’IA",
+      "summary": "Paradox Interactive impose désormais l’utilisation de l’intelligence artificielle générative à ses employés, précisant que tout refus pourrait avoir des conséquences. Face aux critiques, l’éditeur a reconnu un vocabulaire « inutilement agressif », sans pour autant revenir sur cette nouvelle stratégie.",
+      "link": "https://www.01net.com/actualites/tout-refus-aura-des-consequences-un-editeur-de-jeux-video-oblige-ses-salaries-a-utiliser-lia.html",
+      "date": "Décembre 2026",
+      "timestamp": 1797613257.0,
+      "source": "01net.com"
+    },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
